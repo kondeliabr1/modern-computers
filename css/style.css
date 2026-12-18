@@ -1,0 +1,127 @@
+/* Сайт «Сучасні комп'ютери». Базові стилі написано для телефона,
+   ширші екрани доповнюють їх у медіазапитах (mobile-first). */
+:root {
+  --ink: #17231f;
+  --muted: #55645f;
+  --paper: #f4f6f3;
+  --card: #ffffff;
+  --line: #d5dcd7;
+  --green: #0f6b5c;
+  --green-dark: #0a4a40;
+  --sand: #f0e4cf;
+  --error: #b3261e;
+  --radius: 14px;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--paper);
+  font: 1rem/1.6 "Segoe UI", Roboto, Arial, sans-serif;
+}
+img { display: block; max-width: 100%; height: auto; }
+a { color: var(--green); }
+h1, h2, h3 { margin: 0 0 .6rem; line-height: 1.2; }
+h1 { font-size: 1.8rem; }
+h2 { font-size: 1.4rem; }
+h3 { font-size: 1.1rem; }
+p { margin: 0 0 1rem; }
+:focus-visible { outline: 3px solid #e08a2c; outline-offset: 3px; }
+
+.container { width: min(1120px, 100% - 2rem); margin-inline: auto; }
+.section { padding-block: 2rem; }
+.lead { max-width: 65ch; color: var(--muted); }
+.skip-link { position: absolute; left: -999px; }
+.skip-link:focus { left: 1rem; top: .5rem; z-index: 20; padding: .5rem 1rem; background: #fff; }
+
+/* Шапка й меню */
+.site-header { position: sticky; top: 0; z-index: 10; background: var(--green-dark); }
+.site-header .container { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; min-height: 60px; }
+.logo { color: #fff; font-size: 1.15rem; font-weight: 700; text-decoration: none; }
+.menu-button { margin-block: .5rem; padding: .5rem .9rem; color: #fff; background: transparent; border: 1px solid #ffffff80; border-radius: 8px; font: inherit; cursor: pointer; }
+.site-header nav { flex-basis: 100%; }
+.menu { display: none; margin: 0; padding: 0 0 1rem; list-style: none; }
+.menu.is-open { display: block; }
+.menu a { display: block; padding: .6rem 0; color: #fff; text-decoration: none; }
+.menu a:hover, .menu a[aria-current="page"] { text-decoration: underline; text-underline-offset: 6px; }
+
+/* Кнопки */
+.button { display: inline-block; padding: .65rem 1.2rem; color: #fff; background: var(--green); border: 1px solid var(--green); border-radius: 8px; font: inherit; font-weight: 600; text-decoration: none; cursor: pointer; }
+.button:hover { background: var(--green-dark); }
+.button--light { color: var(--green); background: transparent; }
+.button--light:hover { color: #fff; }
+
+/* Слайдер */
+.slider { position: relative; margin-top: 1.5rem; overflow: hidden; background: var(--sand); border-radius: var(--radius); }
+.slide { display: none; gap: 1rem; align-items: center; padding: 1.5rem 1.5rem 4.5rem; }
+.slide.is-active { display: grid; }
+.slide img { width: 100%; max-height: 260px; object-fit: contain; }
+.slider-controls { position: absolute; left: 1.5rem; bottom: 1.2rem; display: flex; gap: .6rem; align-items: center; }
+.slider-controls button { width: 42px; height: 42px; color: var(--ink); background: #fff; border: 1px solid var(--line); border-radius: 50%; font-size: 1.1rem; cursor: pointer; }
+.slider-status { color: var(--muted); font-size: .9rem; }
+
+/* Сітка карток */
+.cards { display: grid; gap: 1.2rem; margin: 0; padding: 0; list-style: none; }
+.card { display: flex; flex-direction: column; padding: 1.2rem; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); }
+.card img { width: 100%; height: 180px; margin-bottom: 1rem; object-fit: contain; }
+.card p { color: var(--muted); }
+.card-actions { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: auto; }
+
+/* Таблиці */
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; background: var(--card); }
+th, td { padding: .7rem .9rem; border: 1px solid var(--line); text-align: left; vertical-align: top; }
+thead th { color: #fff; background: var(--green); }
+tbody th { width: 38%; font-weight: 600; }
+
+/* Сторінка моделі */
+.breadcrumbs { padding-top: 1rem; color: var(--muted); font-size: .9rem; }
+.model { display: grid; gap: 1.5rem; }
+.model-figure { margin: 0; padding: 1rem; background: var(--sand); border-radius: var(--radius); }
+.model-figure button { display: block; width: 100%; padding: 0; background: none; border: 0; cursor: zoom-in; }
+.model-figure img { width: 100%; }
+.model-figure figcaption { margin-top: .6rem; color: var(--muted); font-size: .9rem; }
+.model-nav { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.5rem; }
+
+/* Модальне вікно */
+.modal { width: min(640px, 100% - 2rem); max-height: 90vh; padding: 1.5rem; color: var(--ink); background: var(--card); border: 0; border-radius: var(--radius); }
+.modal::backdrop { background: #0a1f1acc; }
+.modal-close { float: right; width: 40px; height: 40px; background: var(--paper); border: 1px solid var(--line); border-radius: 50%; font-size: 1.2rem; cursor: pointer; }
+.modal dl { display: grid; grid-template-columns: auto 1fr; gap: .4rem 1rem; }
+.modal dt { font-weight: 600; }
+.modal dd { margin: 0; }
+
+/* Форма */
+.form { display: grid; gap: 1rem; max-width: 620px; padding: 1.5rem; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); }
+.field label { display: block; margin-bottom: .3rem; font-weight: 600; }
+.field input, .field select, .field textarea { width: 100%; padding: .65rem .8rem; color: inherit; background: #fff; border: 1px solid #8a9691; border-radius: 8px; font: inherit; }
+.field [aria-invalid="true"] { border: 2px solid var(--error); }
+.field-error { min-height: 1.3em; color: var(--error); font-size: .9rem; }
+.hint { color: var(--muted); font-size: .9rem; }
+
+.site-footer { margin-top: 2rem; padding-block: 1.5rem; color: #dfe9e5; background: var(--green-dark); font-size: .92rem; }
+.site-footer p { margin: 0; }
+
+@media (min-width: 640px) {
+  .cards { grid-template-columns: repeat(2, 1fr); }
+  .slide.is-active { grid-template-columns: 1fr 1fr; }
+}
+
+@media (min-width: 900px) {
+  h1 { font-size: 2.4rem; }
+  h2 { font-size: 1.7rem; }
+  .section { padding-block: 3rem; }
+  .menu-button { display: none; }
+  .site-header nav { flex-basis: auto; }
+  .menu { display: flex; gap: 1.5rem; padding: 0; }
+  .cards { grid-template-columns: repeat(3, 1fr); }
+  .slide { padding: 2.5rem 3rem 5rem; }
+  .slider-controls { left: 3rem; }
+  .model { grid-template-columns: 1fr 1fr; align-items: start; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
