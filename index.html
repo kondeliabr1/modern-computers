@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Сучасні комп’ютери: типи та моделі</title>
+  <meta name="description" content="Сайт про типи сучасних комп’ютерів: настільні, ноутбуки та кишенькові.">
+  <link rel="icon" href="img/mac-mini.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти до вмісту</a>
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="index.html">Сучасні комп’ютери</a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu">Меню</button>
+      <nav aria-label="Головне меню">
+        <ul class="menu" id="menu">
+          <li><a href="index.html" aria-current="page">Головна</a></li>
+          <li><a href="desktops.html">Настільні комп’ютери</a></li>
+          <li><a href="laptops.html">Ноутбуки</a></li>
+          <li><a href="handhelds.html">Кишенькові комп’ютери</a></li>
+          <li><a href="contacts.html">Запитання</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" id="main">
+    <section class="section">
+      <h1>Сучасні комп’ютери</h1>
+      <p class="lead">Сайт допомагає розібратися в типах комп’ютерів і порівняти дев’ять конкретних моделей за характеристиками виробників.</p>
+      <section class="slider" aria-label="Добірка матеріалів">
+        <article class="slide is-active">
+          <div>
+            <h2>Три типи комп’ютерів на одному сайті</h2>
+            <p>Дізнайтеся, чим відрізняються настільні, портативні та кишенькові моделі.</p>
+            <a class="button" href="desktops.html">Настільні комп’ютери</a>
+          </div>
+          <img src="img/imac-24.svg" width="640" height="400" alt="Apple iMac 24 (2024), схематична ілюстрація">
+        </article>
+        <article class="slide">
+          <div>
+            <h2>Ноутбук, який можна полагодити</h2>
+            <p>Framework Laptop 13 дозволяє замінити майже кожну деталь.</p>
+            <a class="button" href="models/framework-laptop-13.html">Про модель</a>
+          </div>
+          <img src="img/framework-laptop-13.svg" width="640" height="400" alt="Framework Laptop 13, схематична ілюстрація">
+        </article>
+        <article class="slide">
+          <div>
+            <h2>Комп’ютер, що вміщується в руках</h2>
+            <p>Steam Deck OLED важить близько 640 г і має звичайний робочий стіл.</p>
+            <a class="button" href="models/steam-deck-oled.html">Про модель</a>
+          </div>
+          <img src="img/steam-deck-oled.svg" width="640" height="400" alt="Valve Steam Deck OLED, схематична ілюстрація">
+        </article>
+        <div class="slider-controls">
+          <button type="button" data-slide="prev" aria-label="Попередній слайд">←</button>
+          <button type="button" data-slide="next" aria-label="Наступний слайд">→</button>
+          <span class="slider-status" aria-live="polite">1 з 3</span>
+        </div>
+      </section>
+    </section>
+
+    <section class="section">
+      <h2>Типи комп’ютерів</h2>
+      <ul class="cards">
+        <li class="card">
+          <img src="img/mac-mini.svg" width="640" height="400" alt="Apple Mac mini (2024), схематична ілюстрація" loading="lazy">
+          <h3>Настільні комп’ютери</h3>
+          <p>Працюють на постійному місці від мережі. Їм не потрібен акумулятор, тому більше місця лишається для охолодження та роз’ємів.</p>
+          <div class="card-actions"><a class="button" href="desktops.html">Переглянути моделі</a></div>
+        </li>
+        <li class="card">
+          <img src="img/thinkpad-x1-carbon.svg" width="640" height="400" alt="Lenovo ThinkPad X1 Carbon Gen 13, схематична ілюстрація" loading="lazy">
+          <h3>Ноутбуки</h3>
+          <p>Поєднують екран, клавіатуру й акумулятор в одному корпусі. Їх обирають для навчання та роботи, яка не прив’язана до одного столу.</p>
+          <div class="card-actions"><a class="button" href="laptops.html">Переглянути моделі</a></div>
+        </li>
+        <li class="card">
+          <img src="img/rog-ally-x.svg" width="640" height="400" alt="ASUS ROG Ally X (2024), схематична ілюстрація" loading="lazy">
+          <h3>Кишенькові комп’ютери</h3>
+          <p>Повноцінні комп’ютери, якими користуються, тримаючи в руках. Нинішні моделі здебільшого розраховані на ігри, але запускають і звичайні програми.</p>
+          <div class="card-actions"><a class="button" href="handhelds.html">Переглянути моделі</a></div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2>Чим вони відрізняються</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th scope="col">Ознака</th><th scope="col">Настільні</th><th scope="col">Ноутбуки</th><th scope="col">Кишенькові</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Живлення</th><td>Від мережі</td><td>Акумулятор і мережа</td><td>Акумулятор і мережа</td></tr>
+            <tr><th scope="row">Екран</th><td>Окремий або в корпусі</td><td>Вбудований</td><td>Вбудований, сенсорний</td></tr>
+            <tr><th scope="row">Введення</th><td>Клавіатура й миша</td><td>Клавіатура й тачпад</td><td>Кнопки, стики, екран</td></tr>
+            <tr><th scope="row">Де зручні</th><td>Постійне робоче місце</td><td>Навчання та поїздки</td><td>Дорога та відпочинок</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Навчальний проєкт. Характеристики взято з сайтів виробників, ілюстрації схематичні.</p>
+    </div>
+  </footer>
+</body>
+</html>

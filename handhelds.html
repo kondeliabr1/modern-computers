@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Кишенькові комп’ютери | Сучасні комп’ютери</title>
+  <meta name="description" content="Кишенькові комп’ютери: опис типу та три моделі.">
+  <link rel="icon" href="img/mac-mini.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти до вмісту</a>
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="index.html">Сучасні комп’ютери</a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu">Меню</button>
+      <nav aria-label="Головне меню">
+        <ul class="menu" id="menu">
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="desktops.html">Настільні комп’ютери</a></li>
+          <li><a href="laptops.html">Ноутбуки</a></li>
+          <li><a href="handhelds.html" aria-current="page">Кишенькові комп’ютери</a></li>
+          <li><a href="contacts.html">Запитання</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" id="main">
+    <section class="section">
+      <h1>Кишенькові комп’ютери</h1>
+      <p class="lead">Повноцінні комп’ютери, якими користуються, тримаючи в руках. Нинішні моделі здебільшого розраховані на ігри, але запускають і звичайні програми.</p>
+      <ul class="cards">
+        <li class="card">
+          <img src="img/steam-deck-oled.svg" width="640" height="400" alt="Valve Steam Deck OLED, схематична ілюстрація" loading="lazy">
+          <h2>Valve Steam Deck OLED</h2>
+          <p>Портативний ігровий комп’ютер на SteamOS.</p>
+          <div class="card-actions">
+            <a class="button" href="models/steam-deck-oled.html">Докладніше</a>
+            <button class="button button--light" type="button" data-modal="quick-steam-deck-oled">Характеристики</button>
+          </div>
+        </li>
+        <li class="card">
+          <img src="img/rog-ally-x.svg" width="640" height="400" alt="ASUS ROG Ally X (2024), схематична ілюстрація" loading="lazy">
+          <h2>ASUS ROG Ally X (2024)</h2>
+          <p>Портативний комп’ютер з акумулятором на 80 Вт·год.</p>
+          <div class="card-actions">
+            <a class="button" href="models/rog-ally-x.html">Докладніше</a>
+            <button class="button button--light" type="button" data-modal="quick-rog-ally-x">Характеристики</button>
+          </div>
+        </li>
+        <li class="card">
+          <img src="img/legion-go.svg" width="640" height="400" alt="Lenovo Legion Go, схематична ілюстрація" loading="lazy">
+          <h2>Lenovo Legion Go</h2>
+          <p>Кишеньковий комп’ютер зі знімними контролерами.</p>
+          <div class="card-actions">
+            <a class="button" href="models/legion-go.html">Докладніше</a>
+            <button class="button button--light" type="button" data-modal="quick-legion-go">Характеристики</button>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <dialog class="modal" id="quick-steam-deck-oled" aria-labelledby="title-steam-deck-oled">
+      <button class="modal-close" type="button" aria-label="Закрити">×</button>
+      <h2 id="title-steam-deck-oled">Valve Steam Deck OLED</h2>
+      <dl>
+        <dt>Процесор</dt><dd>AMD Zen 2, 4 ядра / 8 потоків</dd>
+        <dt>Графіка</dt><dd>RDNA 2, 8 блоків</dd>
+        <dt>Пам’ять</dt><dd>16 ГБ LPDDR5</dd>
+        <dt>Екран</dt><dd>7,4″ OLED, 1280 × 800, до 90 Гц</dd>
+        <dt>Акумулятор</dt><dd>50 Вт·год</dd>
+        <dt>Маса</dt><dd>близько 640 г</dd>
+      </dl>
+    </dialog>
+    <dialog class="modal" id="quick-rog-ally-x" aria-labelledby="title-rog-ally-x">
+      <button class="modal-close" type="button" aria-label="Закрити">×</button>
+      <h2 id="title-rog-ally-x">ASUS ROG Ally X (2024)</h2>
+      <dl>
+        <dt>Процесор</dt><dd>AMD Ryzen Z1 Extreme, 8 ядер</dd>
+        <dt>Графіка</dt><dd>RDNA 3, 12 блоків</dd>
+        <dt>Пам’ять</dt><dd>24 ГБ LPDDR5</dd>
+        <dt>Накопичувач</dt><dd>1 ТБ, M.2 2280</dd>
+        <dt>Екран</dt><dd>7″, 1920 × 1080, 120 Гц</dd>
+        <dt>Акумулятор</dt><dd>80 Вт·год</dd>
+        <dt>Маса</dt><dd>678 г</dd>
+      </dl>
+    </dialog>
+    <dialog class="modal" id="quick-legion-go" aria-labelledby="title-legion-go">
+      <button class="modal-close" type="button" aria-label="Закрити">×</button>
+      <h2 id="title-legion-go">Lenovo Legion Go</h2>
+      <dl>
+        <dt>Процесор</dt><dd>AMD Ryzen Z1 Extreme, 8 ядер</dd>
+        <dt>Екран</dt><dd>8,8″ IPS, 2560 × 1600, 144 Гц</dd>
+        <dt>Яскравість</dt><dd>500 ніт</dd>
+        <dt>Акумулятор</dt><dd>49,2 Вт·год</dd>
+      </dl>
+    </dialog>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Навчальний проєкт. Характеристики взято з сайтів виробників, ілюстрації схематичні.</p>
+    </div>
+  </footer>
+</body>
+</html>

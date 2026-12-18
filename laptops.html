@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ноутбуки | Сучасні комп’ютери</title>
+  <meta name="description" content="Ноутбуки: опис типу та три моделі.">
+  <link rel="icon" href="img/mac-mini.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти до вмісту</a>
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="index.html">Сучасні комп’ютери</a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu">Меню</button>
+      <nav aria-label="Головне меню">
+        <ul class="menu" id="menu">
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="desktops.html">Настільні комп’ютери</a></li>
+          <li><a href="laptops.html" aria-current="page">Ноутбуки</a></li>
+          <li><a href="handhelds.html">Кишенькові комп’ютери</a></li>
+          <li><a href="contacts.html">Запитання</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" id="main">
+    <section class="section">
+      <h1>Ноутбуки</h1>
+      <p class="lead">Поєднують екран, клавіатуру й акумулятор в одному корпусі. Їх обирають для навчання та роботи, яка не прив’язана до одного столу.</p>
+      <ul class="cards">
+        <li class="card">
+          <img src="img/macbook-air-13.svg" width="640" height="400" alt="Apple MacBook Air 13 (2025), схематична ілюстрація" loading="lazy">
+          <h2>Apple MacBook Air 13 (2025)</h2>
+          <p>Легкий ноутбук для щоденних завдань.</p>
+          <div class="card-actions">
+            <a class="button" href="models/macbook-air-13.html">Докладніше</a>
+            <button class="button button--light" type="button" data-modal="quick-macbook-air-13">Характеристики</button>
+          </div>
+        </li>
+        <li class="card">
+          <img src="img/thinkpad-x1-carbon.svg" width="640" height="400" alt="Lenovo ThinkPad X1 Carbon Gen 13, схематична ілюстрація" loading="lazy">
+          <h2>Lenovo ThinkPad X1 Carbon Gen 13</h2>
+          <p>Діловий ноутбук із 14-дюймовим екраном.</p>
+          <div class="card-actions">
+            <a class="button" href="models/thinkpad-x1-carbon.html">Докладніше</a>
+            <button class="button button--light" type="button" data-modal="quick-thinkpad-x1-carbon">Характеристики</button>
+          </div>
+        </li>
+        <li class="card">
+          <img src="img/framework-laptop-13.svg" width="640" height="400" alt="Framework Laptop 13, схематична ілюстрація" loading="lazy">
+          <h2>Framework Laptop 13</h2>
+          <p>Ноутбук, який можна ремонтувати й оновлювати самостійно.</p>
+          <div class="card-actions">
+            <a class="button" href="models/framework-laptop-13.html">Докладніше</a>
+            <button class="button button--light" type="button" data-modal="quick-framework-laptop-13">Характеристики</button>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <dialog class="modal" id="quick-macbook-air-13" aria-labelledby="title-macbook-air-13">
+      <button class="modal-close" type="button" aria-label="Закрити">×</button>
+      <h2 id="title-macbook-air-13">Apple MacBook Air 13 (2025)</h2>
+      <dl>
+        <dt>Процесор</dt><dd>Apple M4</dd>
+        <dt>Пам’ять</dt><dd>від 16 ГБ</dd>
+        <dt>Накопичувач</dt><dd>від 256 ГБ, SSD</dd>
+        <dt>Екран</dt><dd>13,6″, 2560 × 1664, 500 ніт</dd>
+        <dt>Акумулятор</dt><dd>53,8 Вт·год</dd>
+        <dt>Маса</dt><dd>1,24 кг</dd>
+      </dl>
+    </dialog>
+    <dialog class="modal" id="quick-thinkpad-x1-carbon" aria-labelledby="title-thinkpad-x1-carbon">
+      <button class="modal-close" type="button" aria-label="Закрити">×</button>
+      <h2 id="title-thinkpad-x1-carbon">Lenovo ThinkPad X1 Carbon Gen 13</h2>
+      <dl>
+        <dt>Процесор</dt><dd>Intel Core Ultra 7 258V, 8 ядер</dd>
+        <dt>Графіка</dt><dd>Intel Arc 140V, вбудована</dd>
+        <dt>Пам’ять</dt><dd>32 ГБ LPDDR5X</dd>
+        <dt>Екран</dt><dd>14″ OLED, 2880 × 1800</dd>
+      </dl>
+    </dialog>
+    <dialog class="modal" id="quick-framework-laptop-13" aria-labelledby="title-framework-laptop-13">
+      <button class="modal-close" type="button" aria-label="Закрити">×</button>
+      <h2 id="title-framework-laptop-13">Framework Laptop 13</h2>
+      <dl>
+        <dt>Процесор</dt><dd>до AMD Ryzen AI 9 HX 370</dd>
+        <dt>Графіка</dt><dd>до Radeon 890M, вбудована</dd>
+        <dt>Пам’ять</dt><dd>DDR5, до 96 ГБ</dd>
+        <dt>Екран</dt><dd>13,5″, 2880 × 1920, 120 Гц</dd>
+        <dt>Маса</dt><dd>близько 1,3 кг</dd>
+      </dl>
+    </dialog>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Навчальний проєкт. Характеристики взято з сайтів виробників, ілюстрації схематичні.</p>
+    </div>
+  </footer>
+</body>
+</html>

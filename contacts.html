@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Запитання | Сучасні комп’ютери</title>
+  <meta name="description" content="Форма запитання про вибір комп’ютера.">
+  <link rel="icon" href="img/mac-mini.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти до вмісту</a>
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="index.html">Сучасні комп’ютери</a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu">Меню</button>
+      <nav aria-label="Головне меню">
+        <ul class="menu" id="menu">
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="desktops.html">Настільні комп’ютери</a></li>
+          <li><a href="laptops.html">Ноутбуки</a></li>
+          <li><a href="handhelds.html">Кишенькові комп’ютери</a></li>
+          <li><a href="contacts.html" aria-current="page">Запитання</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" id="main">
+    <section class="section">
+      <h1>Поставити запитання</h1>
+      <p class="lead">Форма навчальна: вона перевіряє введені дані, але нікуди їх не надсилає.</p>
+      <form class="form" novalidate>
+        <div class="field">
+          <label for="name">Ім’я</label>
+          <input id="name" name="name" type="text" autocomplete="given-name" aria-describedby="name-error" required>
+          <div class="field-error" id="name-error"></div>
+        </div>
+        <div class="field">
+          <label for="email">Електронна пошта</label>
+          <input id="email" name="email" type="email" autocomplete="email" aria-describedby="email-error" required>
+          <div class="field-error" id="email-error"></div>
+        </div>
+        <div class="field">
+          <label for="phone">Телефон (необов’язково)</label>
+          <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+380XXXXXXXXX" aria-describedby="phone-error">
+          <div class="field-error" id="phone-error"></div>
+        </div>
+        <div class="field">
+          <label for="type">Тип комп’ютера</label>
+          <select id="type" name="type" aria-describedby="type-error" required>
+            <option value="">Оберіть зі списку</option>
+            <option value="desktop">Настільний</option>
+            <option value="laptop">Ноутбук</option>
+            <option value="handheld">Кишеньковий</option>
+          </select>
+          <div class="field-error" id="type-error"></div>
+        </div>
+        <div class="field">
+          <label for="message">Запитання</label>
+          <textarea id="message" name="message" rows="5" aria-describedby="message-error" required></textarea>
+          <div class="field-error" id="message-error"></div>
+        </div>
+        <button class="button" type="submit">Перевірити форму</button>
+      </form>
+    </section>
+
+    <dialog class="modal" id="form-success" aria-labelledby="success-title">
+      <button class="modal-close" type="button" aria-label="Закрити">×</button>
+      <h2 id="success-title">Форму заповнено правильно</h2>
+      <p>Усі поля пройшли перевірку. Це навчальна форма, тому дані не надіслано.</p>
+    </dialog>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Навчальний проєкт. Характеристики взято з сайтів виробників, ілюстрації схематичні.</p>
+    </div>
+  </footer>
+</body>
+</html>

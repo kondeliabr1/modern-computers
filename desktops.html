@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Настільні комп’ютери | Сучасні комп’ютери</title>
+  <meta name="description" content="Настільні комп’ютери: опис типу та три моделі.">
+  <link rel="icon" href="img/mac-mini.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти до вмісту</a>
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="index.html">Сучасні комп’ютери</a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu">Меню</button>
+      <nav aria-label="Головне меню">
+        <ul class="menu" id="menu">
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="desktops.html" aria-current="page">Настільні комп’ютери</a></li>
+          <li><a href="laptops.html">Ноутбуки</a></li>
+          <li><a href="handhelds.html">Кишенькові комп’ютери</a></li>
+          <li><a href="contacts.html">Запитання</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" id="main">
+    <section class="section">
+      <h1>Настільні комп’ютери</h1>
+      <p class="lead">Працюють на постійному місці від мережі. Їм не потрібен акумулятор, тому більше місця лишається для охолодження та роз’ємів.</p>
+      <ul class="cards">
+        <li class="card">
+          <img src="img/imac-24.svg" width="640" height="400" alt="Apple iMac 24 (2024), схематична ілюстрація" loading="lazy">
+          <h2>Apple iMac 24 (2024)</h2>
+          <p>Моноблок, у якому комп’ютер сховано за екраном.</p>
+          <div class="card-actions">
+            <a class="button" href="models/imac-24.html">Докладніше</a>
+            <button class="button button--light" type="button" data-modal="quick-imac-24">Характеристики</button>
+          </div>
+        </li>
+        <li class="card">
+          <img src="img/mac-mini.svg" width="640" height="400" alt="Apple Mac mini (2024), схематична ілюстрація" loading="lazy">
+          <h2>Apple Mac mini (2024)</h2>
+          <p>Компактний настільний комп’ютер без монітора.</p>
+          <div class="card-actions">
+            <a class="button" href="models/mac-mini.html">Докладніше</a>
+            <button class="button button--light" type="button" data-modal="quick-mac-mini">Характеристики</button>
+          </div>
+        </li>
+        <li class="card">
+          <img src="img/framework-desktop.svg" width="640" height="400" alt="Framework Desktop, схематична ілюстрація" loading="lazy">
+          <h2>Framework Desktop</h2>
+          <p>Малий настільний комп’ютер із потужною вбудованою графікою.</p>
+          <div class="card-actions">
+            <a class="button" href="models/framework-desktop.html">Докладніше</a>
+            <button class="button button--light" type="button" data-modal="quick-framework-desktop">Характеристики</button>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <dialog class="modal" id="quick-imac-24" aria-labelledby="title-imac-24">
+      <button class="modal-close" type="button" aria-label="Закрити">×</button>
+      <h2 id="title-imac-24">Apple iMac 24 (2024)</h2>
+      <dl>
+        <dt>Процесор</dt><dd>Apple M4, 10 ядер</dd>
+        <dt>Графіка</dt><dd>10-ядерна, вбудована</dd>
+        <dt>Пам’ять</dt><dd>від 16 ГБ</dd>
+        <dt>Накопичувач</dt><dd>від 256 ГБ, SSD</dd>
+        <dt>Екран</dt><dd>23,5″, 4480 × 2520, 500 ніт</dd>
+        <dt>Маса</dt><dd>4,44 кг</dd>
+      </dl>
+    </dialog>
+    <dialog class="modal" id="quick-mac-mini" aria-labelledby="title-mac-mini">
+      <button class="modal-close" type="button" aria-label="Закрити">×</button>
+      <h2 id="title-mac-mini">Apple Mac mini (2024)</h2>
+      <dl>
+        <dt>Процесор</dt><dd>Apple M4, 10 ядер</dd>
+        <dt>Графіка</dt><dd>10-ядерна, вбудована</dd>
+        <dt>Пам’ять</dt><dd>16 ГБ, до 32 ГБ на замовлення</dd>
+        <dt>Накопичувач</dt><dd>від 256 ГБ, SSD</dd>
+        <dt>Розміри</dt><dd>12,7 × 12,7 × 5,0 см</dd>
+        <dt>Маса</dt><dd>0,67 кг</dd>
+      </dl>
+    </dialog>
+    <dialog class="modal" id="quick-framework-desktop" aria-labelledby="title-framework-desktop">
+      <button class="modal-close" type="button" aria-label="Закрити">×</button>
+      <h2 id="title-framework-desktop">Framework Desktop</h2>
+      <dl>
+        <dt>Процесор</dt><dd>AMD Ryzen AI Max+ 395, 16 ядер</dd>
+        <dt>Графіка</dt><dd>Radeon 8060S, вбудована</dd>
+        <dt>Пам’ять</dt><dd>128 ГБ LPDDR5x</dd>
+        <dt>Накопичувач</dt><dd>2 роз’єми M.2 2280 (PCIe 4.0)</dd>
+        <dt>Блок живлення</dt><dd>400 Вт</dd>
+        <dt>Об’єм корпусу</dt><dd>4,5 л</dd>
+      </dl>
+    </dialog>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Навчальний проєкт. Характеристики взято з сайтів виробників, ілюстрації схематичні.</p>
+    </div>
+  </footer>
+</body>
+</html>
