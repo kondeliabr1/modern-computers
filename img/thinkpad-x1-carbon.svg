@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img">
+<title>Схематична ілюстрація ноутбука ThinkPad X1 Carbon</title>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34424a"/><stop offset="1" stop-color="#8a1f1f"/></linearGradient></defs><ellipse cx="320" cy="368" rx="250" ry="10" fill="#00000022"/>
+<rect x="120" y="73" width="400" height="239" rx="12" fill="#1d2022" /><rect x="129" y="82" width="382" height="221" rx="4" fill="url(#g)" /><rect x="159.56" y="117.36" width="191.0" height="132.6" rx="6" fill="#ffffffcc" /><rect x="159.56" y="117.36" width="191.0" height="22.1" rx="4" fill="#0f6b5c" /><rect x="174.84" y="157.14" width="145.16" height="7.735" rx="3" fill="#7c8d87" /><rect x="174.84" y="179.24" width="118.42" height="7.735" rx="3" fill="#7c8d87" /><rect x="174.84" y="201.34" width="91.67999999999999" height="7.735" rx="3" fill="#7c8d87" /><rect x="174.84" y="223.44000000000003" width="145.16" height="7.735" rx="3" fill="#7c8d87" /><rect x="373.48" y="143.88" width="106.96000000000001" height="106.08" rx="6" fill="#ffffff88" />
+<path d="M75 340 L114 310 L526 310 L565 340 Z" fill="#2c3033"/><rect x="75" y="340" width="490" height="14" rx="6" fill="#1d2022" /><path d="M140 328 L154 315 L486 315 L500 328 Z" fill="#2a3033"/><circle cx="320" cy="321" r="4" fill="#d8232a" />
+</svg>
